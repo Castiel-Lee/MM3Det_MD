@@ -66,10 +66,12 @@ Regarding model weights, you can find them in [`pretrained models`](https://driv
 ## Citation
 If you find this project useful in your research, please consider citing:
 ```
-@article{li2026modalpatch,
-  title={ModalPatch: A Plug-and-Play Module for Robust Multi-Modal 3D Object Detection under Modality Drop},
+@inproceedings{li2026modalpatch,
+  title={{ModalPatch}: A Plug-and-Play Module for Robust Multi-Modal {3D} Object Detection under Modality Drop},
   author={Li, Shuangzhi and Ma, Lei and Li, Xingyu},
-  journal={arXiv preprint arXiv:2603.02481},
-  year={2026}
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages={645--652},
+  year={2026},
+  doi={10.1109/ICRA57385.2026.11696186}
 }
 ```
